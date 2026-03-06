@@ -1,0 +1,14 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-quickbooks==0.9.5
+intuitlib==0.4.0
+pandas==2.2.0
+openpyxl==3.1.2
+python-dotenv==1.0.1
+pydantic==2.6.1
+pydantic-settings==2.1.0
+httpx==0.26.0
+python-multipart==0.0.9
+supabase==2.3.4
+apscheduler==3.10.4
+cryptography==42.0.2
